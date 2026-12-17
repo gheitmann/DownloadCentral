@@ -146,6 +146,7 @@
     <Compile Include="GUI\Retriever.cs" />
     <Compile Include="Localizations\Localization.cs" />
     <Compile Include="PluginHandlers\PluginHandler.cs" />
+    <Compile Include="PluginHandlers\MovieHandler.cs" />
     <Compile Include="PluginHandlers\MovingPicturesHandler.cs" />
     <Compile Include="PluginHandlers\PluginHandlerManager.cs" />
     <Compile Include="GUI\dlCentralGUI.cs" />
