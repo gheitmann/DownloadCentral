@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using WindowPlugins;
@@ -19,11 +19,11 @@ namespace dlCentral.PluginHandlers {
         }
 
         // The video file details we want to grab subtitles for.
-        public override BasicMediaDetail MediaDetail {
+        public override MediaDetail MediaDetail {
             get { return _mediaDetail; }
             set { }
         }
-        private BasicMediaDetail _mediaDetail;
+        private MediaDetail _mediaDetail = new MediaDetail();
 
         public override bool Modified {
             get { return false; }
@@ -33,15 +33,6 @@ namespace dlCentral.PluginHandlers {
         // retrieves info from Moving Pictures
         protected override bool GrabFileDetails() {
             return true;
-        }
-
-        public override bool GetHasSubtitles() {
-            return false;
-        }
-
-        public override void SetHasSubtitles(string fileName, bool value) {
-            if (_mediaDetail.Files == null || _mediaDetail.Files.Count == 0) return;
-
         }
 
         protected override bool IsAvailable() {
