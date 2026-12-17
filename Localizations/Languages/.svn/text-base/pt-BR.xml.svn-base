@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- dlCentral translation file -->
+<!-- Portuguese (Brazil) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- Updated 1st. november 2010 -->
+<strings>
+	<!-- # -->
+
+
+        <!-- A -->
+        <string Field="About">Sobre</string>
+        <string Field="AboutText">dlCentral é um plug-in de downloads para o MediaPortal. Seu propósito consiste em permitir que o usuário baixe filmes/séries possibilitando a gestão deles por plug-ins populares como Moving Pictures e MP-TVSeries. 
+        A melhor maneira de usá-lo é abrindo os plug-ins Moving Pictures ou MP-TVSerie, procurar o filme ou seriado desejado e selecionar o item 'Download' no menu (oculto).
+        Por favor use o aplicativo de configuração do MediaPortal para ajustar melhor o plug-in. Depois de efetuar a busca, você pode organizar os resultados usando o item do menu e, é claro, baixar o filme ou a série.
+        Para maiores informações, visite-nos na página do nosso projeto em Google Code!</string>
+
+        <!-- B -->
+        <string Field="Back">Voltar</string>
+
+        <!-- C -->
+        <string Field="CannotLoadSkin">Impossível carregar a skin\npara o dlCentral!</string>
+
+        <!-- D -->
+        <string Field="DownloadS">Download(s)</string>
+        <string Field="Date">Data</string>
+        <string Field="DownloadStatus">Estado de download</string>
+        <string Field="DownloadQueued">Download na fila!</string>
+        <string Field="DownloadSearch">Buscar download</string>
+
+        <!-- E -->
+        <string Field="Error">Erro</string>
+        <string Field="ErrorWhileRetrievingDownloads">Erro ao obter Downloads!</string>
+        <string Field="ErrorConnection">Erro ao conectar-se com : {0}</string>
+        <string Field="ErrorDownloadNotQueued">Erro; download não está na fila!</string>
+
+        <!-- F -->
+
+        <!-- G -->
+
+        <!-- H -->
+
+        <!-- I -->
+        <string Field="Initializing">Inicializando</string>
+        <string Field="Info">Informações</string>
+
+        <!-- L -->
+
+        <!-- M -->
+
+        <!-- N -->
+        <string Field="NoResultsFound">Nenhum resultado encontrado</string>
+        <string Field="Name">Nome</string>
+        <string Field="NoDownloadsActive">Nenhum download ativo</string>
+
+        <!-- O -->
+        <string Field="OK">OK</string>
+
+        <!-- P -->
+
+        <!-- Q -->
+
+        <!-- R -->
+
+        <!-- S -->
+	<string Field="Status">Estado</string>
+	<string Field="Sites">Site(s)</string>
+        <string Field="SearchingSite">Buscando no site...</string>
+        <string Field="Sorting">Organização</string>
+        <string Field="Sort">Organizar</string>
+        <string Field="SortBy">Organizar por: {0}</string>
+        <string Field="SortByName">Organizar por nome</string>
+        <string Field="SortByDate">Organizar por data</string>
+
+        <!-- T -->
+	<string Field="TorrentSearch">Buscar por torrent</string>
+
+        <!-- U -->
+
+        <!-- V -->
+
+        <!-- W -->
+
+
+</strings>

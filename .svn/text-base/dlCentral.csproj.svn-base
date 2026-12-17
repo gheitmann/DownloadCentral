@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C25B63CE-F048-41D1-B848-D0B38716D925}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>dlCentral</RootNamespace>
+    <AssemblyName>dlCentral</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <StartupObject>
+    </StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CookComputing.XmlRpcV2">
+      <HintPath>..\External\CookComputing.XmlRpcV2.dll</HintPath>
+    </Reference>
+    <Reference Include="Core, Version=1.1.0.16045, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\MediaPortal v1.1\Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Cornerstone, Version=1.0.8.1153, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\Cornerstone.dll</HintPath>
+    </Reference>
+    <Reference Include="Dialogs, Version=1.1.0.16051, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\MediaPortal v1.1\Dialogs.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="MovingPictures, Version=1.0.8.1153, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\MovingPictures.dll</HintPath>
+    </Reference>
+    <Reference Include="MP-TVSeries, Version=2.6.4.1256, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\MP-TVSeries.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=3.5.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NLog, Version=1.0.0.505, Culture=neutral, PublicKeyToken=5120e14c03d0593c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\NLog.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Utils, Version=2.2.7.16040, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\External\MediaPortal v1.1\Utils.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Config\AddConfigForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Config\AddConfigForm.designer.cs">
+      <DependentUpon>AddConfigForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Config\ConfigForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Config\ConfigForm.Designer.cs">
+      <DependentUpon>ConfigForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TorrentHandlers\ATHandler.cs" />
+    <Compile Include="TorrentHandlers\KTHandler.cs" />
+    <Compile Include="TorrentHandlers\MonovaHandler.cs" />
+    <Compile Include="TorrentHandlers\TorrentIds.cs" />
+    <Compile Include="TorrentHandlers\CTHandler.cs" />
+    <Compile Include="TorrentHandlers\IsoHuntHandler.cs" />
+    <Compile Include="TorrentHandlers\TorrentHandlerType.cs" />
+    <Compile Include="dlCentralCore.cs" />
+    <Compile Include="GUI\CustomExceptions.cs" />
+    <Compile Include="GUI\GUIDialogStatus.cs" />
+    <Compile Include="GUI\Items\StatusItem.cs" />
+    <Compile Include="PluginHandlers\TVSeriesHandler.cs" />
+    <Compile Include="Properties\VersionInfo.cs" />
+    <Compile Include="PluginHandlers\PluginHandlerType.cs" />
+    <Compile Include="PluginHandlers\SiteSearchType.cs" />
+    <Compile Include="GUI\SiteSortDetails.cs" />
+    <Compile Include="PluginHandlers\MediaDetail.cs" />
+    <Compile Include="Scrapper\Moviemeter.cs" />
+    <Compile Include="Scrapper\TheMovieDB.cs" />
+    <Compile Include="TorrentHandlers\TorrentHandler.cs" />
+    <Compile Include="TorrentHandlers\TorrentHandlerManager.cs" />
+    <Compile Include="Settings\Data\ItemSortMethod.cs" />
+    <Compile Include="GUI\GUIListItemComparer.cs" />
+    <Compile Include="GUI\GUIControls.cs" />
+    <Compile Include="Utils\Extensions.cs" />
+    <Compile Include="Utils\MediaTags.cs" />
+    <Compile Include="Utils\StringEnum.cs" />
+    <Compile Include="GUI\GUIDialogMultiSelect.cs" />
+    <Compile Include="GUI\Retriever.cs" />
+    <Compile Include="Localizations\Localization.cs" />
+    <Compile Include="PluginHandlers\PluginHandler.cs" />
+    <Compile Include="PluginHandlers\MovingPicturesHandler.cs" />
+    <Compile Include="PluginHandlers\PluginHandlerManager.cs" />
+    <Compile Include="GUI\dlCentralGUI.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Settings\Data\dlCentralSettings.cs" />
+    <Compile Include="Settings\SettingsManager.cs" />
+    <Compile Include="GUI\Items\MultiSelectionitem.cs" />
+    <Compile Include="GUI\Status.cs" />
+    <Compile Include="GUI\Items\SiteItem.cs" />
+    <Compile Include="Utils\FileUtils.cs" />
+    <Compile Include="Utils\GUIUtils.cs" />
+    <Compile Include="Utils\MediaInfoWrapper.cs" />
+    <Compile Include="Utils\dlCentralUtils.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Config\AddConfigForm.resx">
+      <DependentUpon>AddConfigForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Config\ConfigForm.resx">
+      <DependentUpon>ConfigForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Config\Images\dlCentral_Icon_Disabled.png" />
+    <EmbeddedResource Include="Config\Images\dlCentral_Icon_Enabled.png" />
+    <Content Include="GUI\Skins\Blue3wide\DialogMultiSelect.xml" />
+    <Content Include="GUI\Skins\Blue3wide\Media\defaultSubtitles.png" />
+    <Content Include="GUI\Skins\Blue3wide\Media\defaultSubtitlesFolder.png" />
+    <Content Include="GUI\Skins\Blue3wide\Media\defaultSubtitlesFolderBack.png" />
+    <Content Include="GUI\Skins\Blue3wide\Media\hover_subcentral.png" />
+    <Content Include="GUI\Skins\Blue3wide\Media\SubCentral_Background.png" />
+    <Content Include="GUI\Skins\Blue3wide\Media\SubCentral_Button_Long_Focused.png" />
+    <Content Include="GUI\Skins\Blue3wide\Media\SubCentral_MainOverlay.png" />
+    <Content Include="GUI\Skins\Blue3wide\SubCentral.Search.xml" />
+    <Content Include="GUI\Skins\Blue3wide\SubCentral.xml" />
+    <Content Include="GUI\Skins\Blue3wide\SubCentral.Main.xml" />
+    <Content Include="GUI\Skins\Blue3\DialogMultiSelect.xml" />
+    <Content Include="GUI\Skins\Blue3\Media\defaultSubtitles.png" />
+    <Content Include="GUI\Skins\Blue3\Media\defaultSubtitlesFolder.png" />
+    <Content Include="GUI\Skins\Blue3\Media\defaultSubtitlesFolderBack.png" />
+    <Content Include="GUI\Skins\Blue3\Media\hover_subcentral.png" />
+    <Content Include="GUI\Skins\Blue3\Media\SubCentral_Background.png" />
+    <Content Include="GUI\Skins\Blue3\Media\SubCentral_Button_Long_Focused.png" />
+    <Content Include="GUI\Skins\Blue3\Media\SubCentral_MainOverlay.png" />
+    <Content Include="GUI\Skins\Blue3\SubCentral.Main.xml" />
+    <Content Include="GUI\Skins\Blue3\SubCentral.ModifySearch.xml" />
+    <Content Include="GUI\Skins\Blue3\SubCentral.Search.xml" />
+    <Content Include="GUI\Skins\Blue3\SubCentral.xml" />
+    <Content Include="Localizations\Languages\da.xml" />
+    <Content Include="Localizations\Languages\de.xml" />
+    <Content Include="Localizations\Languages\en-US.xml" />
+    <None Include="Resources\dlCentralIcon.ico" />
+    <None Include="Resources\dlCentralLogo.jpg" />
+    <None Include="Resources\FolderPageWhite.png" />
+    <None Include="Resources\PageWhiteText.png" />
+    <None Include="Properties\VersionInfo.cs.tmpl" />
+    <None Include="Resources\Edit.png" />
+    <None Include="Resources\Settings.png" />
+    <None Include="Resources\OK.png" />
+    <None Include="Resources\Languages.png" />
+    <None Include="Resources\Information.png" />
+    <None Include="Resources\Help.png" />
+    <None Include="Resources\Folders.png" />
+    <None Include="Resources\Delete.png" />
+    <None Include="Resources\CogAdd.png" />
+    <None Include="Resources\Cancel.png" />
+    <None Include="Resources\ArrowUp.png" />
+    <None Include="Resources\ArrowDown.png" />
+    <None Include="Resources\Add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <PropertyGroup>
+    <PostBuildEvent>copy "$(TargetDir)\dlcentral.*" "C:\Program Files\Team MediaPortal\MediaPortal\plugins\Windows" /Y</PostBuildEvent>
+    <PreBuildEvent>subwcrev "$(SolutionDir)." "$(ProjectDir)Properties\VersionInfo.cs.tmpl" "$(ProjectDir)Properties\VersionInfo.cs"</PreBuildEvent>
+  </PropertyGroup>
+</Project>

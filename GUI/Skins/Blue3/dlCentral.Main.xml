@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+        <control>
+            <id>912</id>
+            <type>textbox</type>
+            <onleft>202</onleft>
+            <onright>50</onright>
+            <onup>912</onup>
+            <ondown>912</ondown>
+            <visible>Control.IsVisible(101)</visible>
+            <posX>123</posX>
+            <posY>201</posY>
+            <width>583</width>
+            <height>363</height>
+            <spinPosX>700</spinPosX>
+            <spinPosY>550</spinPosY>
+            <spinHeight>30</spinHeight>
+            <spinWidth>30</spinWidth>
+            <font>font11</font>
+            <animation effect="Fade" time="250">VisibleChange</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+            <label>#dlCentral.About</label>
+            <spinAlign>left</spinAlign>
+            <spinCanFocus>yes</spinCanFocus>
+        </control>
+        <control>
+            <id>500</id>
+            <description>Dummy Button</description>
+            <type>button</type>
+            <onleft>202</onleft>
+            <onright>50</onright>
+            <onup>500</onup>
+            <ondown>500</ondown>
+            <visible>no</visible>
+            <textureFocus>-</textureFocus>
+            <textureNoFocus>-</textureNoFocus>
+            <label>-</label>
+        </control>
+    </controls>
+</window>

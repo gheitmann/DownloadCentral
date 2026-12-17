@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 40
+/svn/!svn/ver/100/trunk/dlCentral/Config
+END
+ConfigForm.resx
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/100/trunk/dlCentral/Config/ConfigForm.resx
+END
+ConfigForm.Designer.cs
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/100/trunk/dlCentral/Config/ConfigForm.Designer.cs
+END
+ConfigForm.cs
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/100/trunk/dlCentral/Config/ConfigForm.cs
+END
+AddConfigForm.resx
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/2/trunk/dlCentral/Config/AddConfigForm.resx
+END
+AddConfigForm.designer.cs
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/14/trunk/dlCentral/Config/AddConfigForm.designer.cs
+END
+AddConfigForm.cs
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/2/trunk/dlCentral/Config/AddConfigForm.cs
+END

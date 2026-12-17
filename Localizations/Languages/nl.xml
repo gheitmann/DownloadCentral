@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- dlCentral translation file -->
+<!-- English (US) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- Updated 21. october 2010 -->
+<strings>
+	<!-- # -->
+
+
+        <!-- A -->
+        <string Field="About">Info</string>
+        <string Field="AboutText">dlCentral is een download plug-in voor de HTPC-applicatie MediaPortal. Het doel van de plug-in is om de gebruiker de mogelijkheid te geven om Films en TV-series te downloaden welke worden beheerd middels de MovingPictures en MP-TVSeries plug-ins. 
+        De beste manier om deze plugin te gebruiken is door naar de MovingPictures of MPTVSeries plugin te navigeren en daar in het (verborgen) menu te kiezen voor 'Download'.
+        Gebruik de MediaPortal Configuratie om geavanceerde instellingen te wijzigen. Wanneer de zoekopdracht is uitgevoerd kunnen de resultaten via het menu worden gesorteerd en uiteraard worden gedownload.
+        Bezoek onze Google Code Download Central projectpagina voor meer informatie!</string>
+
+        <!-- B -->
+        <string Field="Back">Vorige</string>
+
+        <!-- C -->
+        <string Field="CannotLoadSkin">Kan de skinfile skin\nfile voor dlCentral niet laden!</string>
+
+        <!-- D -->
+        <string Field="DownloadS">Download(s)</string>
+        <string Field="Date">Datum</string>
+        <string Field="DownloadStatus">Download status</string>
+        <string Field="DownloadQueued">Download Queued!</string>
+        <string Field="DownloadSearch">Download zoeken</string>
+
+        <!-- E -->
+        <string Field="Error">Error</string>
+        <string Field="ErrorWhileRetrievingDownloads">Fout tijdens het downloaden!</string>
+        <string Field="ErrorConnection">Fout tijdens verbinding maken met site : {0}</string>
+        <string Field="ErrorDownloadNotQueued">Fout geen queue kunnen aanmaken!</string>
+
+        <!-- F -->
+
+        <!-- G -->
+
+        <!-- H -->
+
+        <!-- I -->
+        <string Field="Initializing">Initializeren</string>
+        <string Field="Info">Info</string>
+
+        <!-- L -->
+
+        <!-- M -->
+
+        <!-- N -->
+        <string Field="NoResultsFound">Geen resultaten gevonden</string>
+        <string Field="Name">Naam</string>
+        <string Field="NoDownloadsActive">Geen downloads actief</string>
+
+        <!-- O -->
+        <string Field="OK">OK</string>
+
+        <!-- P -->
+
+        <!-- Q -->
+
+        <!-- R -->
+
+        <!-- S -->
+        <string Field="Status">Status</string>
+        <string Field="Sites">Site(s)</string>
+        <string Field="SearchingSite">Site aan het doorzoeken...</string>
+        <string Field="Sorting">Sorteren</string>
+        <string Field="Sort">Sorteren</string>
+        <string Field="SortBy">Sorteer op: {0}</string>
+        <string Field="SortByName">Sorteer op Naam</string>
+        <string Field="SortByDate">Sorteer op Datum</string>
+
+        <!-- T -->
+        <string Field="TorrentSearch">Torrent Site</string>
+        <!-- U -->
+
+        <!-- V -->
+
+        <!-- W -->
+
+
+</strings>

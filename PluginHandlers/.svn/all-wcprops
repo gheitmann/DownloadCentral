@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/47/trunk/dlCentral/PluginHandlers
+END
+PluginHandlerManager.cs
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/6/trunk/dlCentral/PluginHandlers/PluginHandlerManager.cs
+END
+PluginHandler.cs
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/45/trunk/dlCentral/PluginHandlers/PluginHandler.cs
+END
+MovingPicturesHandler.cs
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/45/trunk/dlCentral/PluginHandlers/MovingPicturesHandler.cs
+END
+SiteSearchType.cs
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/45/trunk/dlCentral/PluginHandlers/SiteSearchType.cs
+END
+MovieHandler.cs
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/6/trunk/dlCentral/PluginHandlers/MovieHandler.cs
+END
+PluginHandlerType.cs
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/6/trunk/dlCentral/PluginHandlers/PluginHandlerType.cs
+END
+ManualSearchHandler.cs
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/6/trunk/dlCentral/PluginHandlers/ManualSearchHandler.cs
+END
+MediaDetail.cs
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/47/trunk/dlCentral/PluginHandlers/MediaDetail.cs
+END
+TVSeriesHandler.cs
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/45/trunk/dlCentral/PluginHandlers/TVSeriesHandler.cs
+END

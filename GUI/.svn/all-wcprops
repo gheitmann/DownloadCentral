@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 36
+/svn/!svn/ver/82/trunk/dlCentral/GUI
+END
+CustomExceptions.cs
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/2/trunk/dlCentral/GUI/CustomExceptions.cs
+END
+dlCentralGUI.cs
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/76/trunk/dlCentral/GUI/dlCentralGUI.cs
+END
+GUIDialogMultiSelect.cs
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/2/trunk/dlCentral/GUI/GUIDialogMultiSelect.cs
+END
+SiteSortDetails.cs
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/2/trunk/dlCentral/GUI/SiteSortDetails.cs
+END
+Status.cs
+K 25
+svn:wc:ra_dav:version-url
+V 45
+/svn/!svn/ver/2/trunk/dlCentral/GUI/Status.cs
+END
+Retriever.cs
+K 25
+svn:wc:ra_dav:version-url
+V 49
+/svn/!svn/ver/58/trunk/dlCentral/GUI/Retriever.cs
+END
+GUIDialogStatus.cs
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/82/trunk/dlCentral/GUI/GUIDialogStatus.cs
+END
+GUIControls.cs
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/45/trunk/dlCentral/GUI/GUIControls.cs
+END
+GUIListItemComparer.cs
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/2/trunk/dlCentral/GUI/GUIListItemComparer.cs
+END

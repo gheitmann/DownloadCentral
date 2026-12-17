@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- dlCentral translation file -->
+<!-- English (US) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- Updated 21. october 2010 -->
+<strings>
+	<!-- # -->
+
+
+        <!-- A -->
+        <string Field="About">About</string>
+        <string Field="AboutText">dlCentral is a download plug-in for the MediaPortal HTPC application. The purpose of the plug-in is to allow user to download movies/series for movies or TV shows managed by popular Moving Pictures and MP-TVSeries plug-ins. 
+        Best way to use the plug-in is by opening Moving Pictures or MP-TVSeries plug-in, browsing to movie/TV show and selecting 'Download' item in (Hidden) menu.
+        Please use the MediaPortal configuration to setup the plug-in more thoroughly. After the search is done, you can sort the results using the menu item and of course, download the movie/serie.
+        for more information, visit us on our Google Code Download Central project page!</string>
+
+        <!-- B -->
+        <string Field="Back">Back</string>
+
+        <!-- C -->
+        <string Field="CannotLoadSkin">Could not load the skin\nfile for dlCentral!</string>
+
+        <!-- D -->
+        <string Field="DownloadS">Download(s)</string>
+        <string Field="Date">Date</string>
+        <string Field="DownloadStatus">Download status</string>
+        <string Field="DownloadQueued">Download Queued!</string>
+        <string Field="DownloadSearch">Download search</string>
+
+        <!-- E -->
+        <string Field="Error">Error</string>
+        <string Field="ErrorWhileRetrievingDownloads">Error retrieving Downloads!</string>
+        <string Field="ErrorConnection">Error connecting to : {0}</string>
+        <string Field="ErrorDownloadNotQueued">Error download not Queued!</string>
+
+        <!-- F -->
+
+        <!-- G -->
+
+        <!-- H -->
+
+        <!-- I -->
+        <string Field="Initializing">Initializing</string>
+        <string Field="Info">Info</string>
+
+        <!-- L -->
+
+        <!-- M -->
+
+        <!-- N -->
+        <string Field="NoResultsFound">No results found</string>
+        <string Field="Name">Name</string>
+        <string Field="NoDownloadsActive">No downloads active</string>
+
+        <!-- O -->
+        <string Field="OK">OK</string>
+
+        <!-- P -->
+
+        <!-- Q -->
+
+        <!-- R -->
+
+        <!-- S -->
+	<string Field="Status">Status</string>
+	<string Field="Sites">Site(s)</string>
+        <string Field="SearchingSite">Searching Site...</string>
+        <string Field="Sorting">Sorting</string>
+        <string Field="Sort">Sort</string>
+        <string Field="SortBy">Sort by: {0}</string>
+        <string Field="SortByName">Sort by Name</string>
+        <string Field="SortByDate">Sort by Date</string>
+
+        <!-- T -->
+	<string Field="TorrentSearch">Torrent Search</string>
+
+        <!-- U -->
+
+        <!-- V -->
+
+        <!-- W -->
+
+
+</strings>

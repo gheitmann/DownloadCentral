@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>181966</id>
+    <defaultcontrol>912</defaultcontrol>
+    <allowoverlay>control.isvisible(1337)</allowoverlay>
+    <define>#header.label:#dlCentral.Header.Label</define>
+    <define>#header.background.custom:dlCentral_Background.png</define>
+    <controls>
+        <control>
+            <id>101</id>
+            <description>Visible when in the main view mode.</description>
+            <type>label</type>
+            <posX>-50</posX>
+            <posY>-50</posY>
+            <width>1</width>
+        </control>
+        <control>
+            <id>102</id>
+            <description>Visible when in the file view mode.</description>
+            <type>label</type>
+            <posX>-50</posX>
+            <posY>-50</posY>
+            <width>1</width>
+        </control>
+        <control>
+            <id>103</id>
+            <description>Visible when in the manual search mode.</description>
+            <type>label</type>
+            <posX>-50</posX>
+            <posY>-50</posY>
+            <width>1</width>
+        </control>
+        <control>
+            <id>0</id>
+            <description>BG</description>
+            <type>image</type>
+            <width>720</width>
+            <height>576</height>
+            <texture>#header.background.custom</texture>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Backdrop</description>
+            <type>image</type>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>720</width>
+            <height>576</height>
+            <texture>#dlCentral.Search.Media.FanArt</texture>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Backdrop Overlay</description>
+            <type>image</type>
+            <posX>0</posX>
+            <posY>0</posY>
+            <width>720</width>
+            <height>576</height>
+            <texture>dlCentral_MainOverlay.png</texture>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Current View/Category Label</description>
+            <type>label</type>
+            <visible>true</visible>
+            <posX>10</posX>
+            <posY>21</posY>
+            <width>300</width>
+            <font>font13</font>
+            <textcolor>ffffffff</textcolor>
+            <align>LEFT</align>
+            <label>#header.label</label>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Date Time</description>
+            <type>label</type>
+            <posX>700</posX>
+            <posY>1</posY>
+            <font>font12</font>
+            <textcolor>ffa9d0f7</textcolor>
+            <align>RIGHT</align>
+            <label>#date / #time</label>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <import>dlCentral.Main.xml</import>
+        <import>dlCentral.Search.xml</import>
+        <import>dlCentral.HiddenMenu.xml</import>
+    </controls>
+</window>

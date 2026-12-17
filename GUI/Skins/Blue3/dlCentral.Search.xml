@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+        <control>
+            <id>0</id>
+            <description>Media File(s)</description>
+            <type>fadelabel</type>
+            <visible>control.isvisible(102)+string.equals(#dlCentral.Search.SearchType.Type,TVSHOW)</visible>
+            <posX>21</posX>
+            <posY>555</posY>
+            <width>100</width>
+            <textcolor>ffffffff</textcolor>
+            <label>#dlCentral.Search.Files.AllNames</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>TVSeries Media Title</description>
+            <type>fadelabel</type>
+            <visible>control.isvisible(102)+string.equals(#dlCentral.Search.SearchType.Type,TVSHOW)</visible>
+            <posX>520</posX>
+            <posY>23</posY>
+            <width>340</width>
+            <font>font11</font>
+            <align>RIGHT</align>
+            <label>#dlCentral.Search.Media.TitleWithSE</label>
+            <animation delay="300" effect="Slide" end="0,0" start="-514,0" time="700" tween="Bounce">Visible</animation>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+            <wrapString> |  </wrapString>
+            <scrollStartDelaySec>10</scrollStartDelaySec>
+        </control>
+        <control>
+            <id>911</id>
+            <description>Cover Art</description>
+            <type>image</type>
+            <visible>control.isvisible(102)</visible>
+            <posX>21</posX>
+            <posY>195</posY>
+            <width>192</width>
+            <height>187</height>
+            <texture>#dlCentral.Search.Media.Thumb</texture>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Cover Art Glass Overlay</description>
+            <type>image</type>
+            <visible>control.isvisible(102)+Control.HasThumb(911)</visible>
+            <posX>23</posX>
+            <posY>199</posY>
+            <width>186</width>
+            <height>177</height>
+            <texture>glassoverlay2.png</texture>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <type>image</type>
+            <visible>control.isvisible(102)</visible>
+            <posX>0</posX>
+            <posY>675</posY>
+            <width>128</width>
+            <height>47</height>
+            <texture>imagestreamtitle.png</texture>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Media Count Label</description>
+            <type>label</type>
+            <visible>control.isvisible(102)</visible>
+            <posX>640</posX>
+            <posY>23</posY>
+            <font>font11</font>
+            <textcolor>ffffffff</textcolor>
+            <align>RIGHT</align>
+            <label>#itemcount</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <description>group element</description>
+            <type>group</type>
+            <control>
+                <id>50</id>
+                <description>listcontrol</description>
+                <type>listcontrol</type>
+                <onleft>202</onleft>
+                <onright>202</onright>
+                <visible>Control.IsVisible(102)</visible>
+                <posX>300</posX>
+                <posY>193</posY>
+                <width>410</width>
+                <height>376</height>
+                <animation effect="Fade" time="250">VisibleChange</animation>
+                <animation effect="Fade" time="250">WindowClose</animation>
+                <scrollOffset>2</scrollOffset>
+                <textureHeight>40</textureHeight>
+                <itemWidth>30</itemWidth>
+                <itemHeight>30</itemHeight>
+                <IconXOff>10</IconXOff>
+                <IconYOff>6</IconYOff>
+                <textXOff>10</textXOff>
+                <textXOff2>405</textXOff2>
+                <textYOff2>22</textYOff2>
+                <textXOff3>50</textXOff3>
+                <textYOff3>22</textYOff3>
+                <font>font12</font>
+                <font2>font10</font2>
+                <font3>font10</font3>
+                <textYOff>2</textYOff>
+                <spinCanFocus>no</spinCanFocus>
+                <spinWidth>20</spinWidth>
+                <spinHeight>20</spinHeight>
+                <spinPosX>665</spinPosX>
+                <spinPosY>545</spinPosY>
+                <PinIconXOff>627</PinIconXOff>
+                <PinIconYOff>4</PinIconYOff>
+                <playedColor>ff77ccff</playedColor>
+                <textcolor2>ffffffff</textcolor2>
+                <textcolor3>ffffffff</textcolor3>
+            </control>
+        </control>
+        <control>
+            <id>210</id>
+            <type>textboxscrollup</type>
+            <visible>Control.IsVisible(102)</visible>
+            <posX>22</posX>
+            <posY>388</posY>
+            <width>273</width>
+            <height>165</height>
+        </control>
+    </controls>
+</window>

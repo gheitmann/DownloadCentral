@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+        <control>
+            <description>action menu</description>
+            <type>actiongroup</type>
+            <dimColor>00ffffff</dimColor>
+            <width>243</width>
+            <height>375</height>
+            <buttonX>0</buttonX>
+            <buttonY>0</buttonY>
+            <buttonwidth>106</buttonwidth>
+            <buttonheight>720</buttonheight>
+            <onexit>50</onexit>
+            <defaultcontrol>202</defaultcontrol>
+            <textureFocus>-</textureFocus>
+            <textureNoFocus>-</textureNoFocus>
+            <control>
+                <type>image</type>
+                <visible>!control.hasfocus(50)+!control.hasfocus(912)</visible>
+                <posX>32</posX>
+                <posY>188</posY>
+                <width>243</width>
+                <height>375</height>
+                <texture>Backslide.png</texture>
+                <animation effect="Slide" reversible="FALSE" start="-300,0" time="250">Visible</animation>
+                <animation effect="Slide" end="-300,0" reversible="FALSE" time="250">Hidden</animation>
+                <colorDiffuse>fffffffff</colorDiffuse>
+            </control>
+            <control>
+                <description>group element</description>
+                <type>group</type>
+                <visible>!control.hasfocus(50)+!control.hasfocus(912)</visible>
+                <animation effect="Slide" reversible="FALSE" start="-300,0" time="250">Visible</animation>
+                <animation effect="Slide" end="-300,0" reversible="FALSE" time="250">Hidden</animation>
+                <control>
+                    <description>button group</description>
+                    <type>group</type>
+                    <visible>!control.hasfocus(50)+!control.hasfocus(912)</visible>
+                    <posX>71</posX>
+                    <posY>250</posY>
+                    <layout>StackLayout</layout>
+                    <animation effect="Slide" reversible="FALSE" start="-300,0" time="250">Visible</animation>
+                    <animation effect="Slide" end="-300,0" reversible="FALSE" time="250">Hidden</animation>
+                    <control>
+                        <id>202</id>
+                        <description>Cancel Button</description>
+                        <type>button</type>
+                        <onleft>202</onleft>
+                        <onright>912</onright>
+                        <onup>201</onup>
+                        <ondown>203</ondown>
+                        <label>Cancel</label>
+                    </control>
+                    <control>
+                        <id>203</id>
+                        <description>Sort</description>
+                        <type>sortbutton</type>
+                        <onleft>205</onleft>
+                        <onright>912</onright>
+                        <onup>202</onup>
+                        <ondown>204</ondown>
+                        <label>Sort</label>
+                    </control>
+                    <control>
+                        <id>204</id>
+                        <description>Status</description>
+                        <type>button</type>
+                        <onleft>50</onleft>
+                        <onright>912</onright>
+                        <onup>203</onup>
+                        <ondown>205</ondown>
+                        <label>Status</label>
+                    </control>
+                    <control>
+                        <id>205</id>
+                        <description>About</description>
+                        <type>button</type>
+                        <onleft>50</onleft>
+                        <onright>912</onright>
+                        <onup>204</onup>
+                        <ondown>2</ondown>
+                        <label>About</label>
+                    </control>
+                </control>
+            </control>
+        </control>
+    </controls>
+</window>
