@@ -1,0 +1,42 @@
+{
+  "name": "Download Central",
+  "id": "271ab35f-d1b5-4c65-b4ae-8d1508ae4d27",
+  "version": [
+    1,
+    0,
+    6,
+    0
+  ],
+  "author": "Gup",
+  "homepage": "https://code.google.com/archive/p/dlcentral/",
+  "forum_page": "",
+  "description": "Downloads movies and TV shows managed by MovingPictures and MP-TVSeries",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{db6aef96-34ae-4d63-a0f1-f84c2edcab95}-dlCentral.dll",
+      "dest": "%Plugins%\\Windows\\dlCentral.dll",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/Installer{CopyFile}{a1b2c3d4-5e6f-4a7b-8c9d-0e1f2a3b4c5d}-CookComputing.XmlRpcV2.dll",
+      "dest": "%Plugins%\\Windows\\CookComputing.XmlRpcV2.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{b3d3890e-02e1-44e1-b646-6fb291d60594}-en-US.xml",
+      "dest": "%Language%\\dlCentral\\en-US.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{280ce61d-efb1-4a37-8893-711c25b7f661}-nl.xml",
+      "dest": "%Language%\\dlCentral\\nl.xml",
+      "update": "OverwriteIfOlder"
+    },
+    {
+      "local": "packaging/payload/{e645edb8-04b1-4cc6-8ba1-aed5d552c570}-pt-BR.xml",
+      "dest": "%Language%\\dlCentral\\pt-BR.xml",
+      "update": "OverwriteIfOlder"
+    }
+  ]
+}
