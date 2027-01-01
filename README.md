@@ -1,5 +1,13 @@
 # Download Central (dlCentral)
 
+## Original project
+
+- Original repository: https://code.google.com/archive/p/dlcentral/
+- Original author(s): Gup
+- Licence: GNU General Public License (source headers).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Download search plugin for MediaPortal 1.39 with Moving Pictures and MP-TVSeries integration.
 
 ## Package
